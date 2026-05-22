@@ -24,8 +24,6 @@ import marimo
 app = marimo.App(width='full')
 
 with app.setup:
-    from multiprocessing import Pool
-
     import altair
     import marimo as mo
     import numpy as np
@@ -287,8 +285,9 @@ def data_display(dol_data: DOL):
 
     freeze_pct = np.linspace(0.0, 95, 950)
 
-    with Pool() as t_pool:
-        temperature = t_pool.map(freeze.freezing_point, freeze_pct)
+    temperature = []
+    for i in freeze_pct:
+        temperature.append(freeze.freezing_point(i))
 
     freezing_curve = pd.DataFrame({'frozen': freeze_pct, 'temp': temperature})
 
