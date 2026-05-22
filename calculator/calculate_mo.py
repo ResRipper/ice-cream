@@ -23,7 +23,7 @@ import marimo
 
 app = marimo.App(width='full')
 
-with app.setup:
+with app.setup(hide_code=True):
     import altair
     import marimo as mo
     import numpy as np
@@ -218,13 +218,13 @@ class Freeze:
         self.total_solid = total_solid
 
 
-@app.cell
+@app.cell(hide_code=True)
 def upload():
     data_file = mo.ui.file(filetypes=['.json'], kind='area', multiple=True, label='Upload data files')
     mo.vstack([data_file])
 
 
-@app.cell
+@app.cell(hide_code=True)
 def igd_select():
     import json
 
@@ -260,7 +260,7 @@ def dol_calc():
     )
 
 
-@app.cell
+@app.cell(hide_code=True)
 def data_display(dol_data: DOL):
 
     # DoL data
@@ -304,7 +304,7 @@ def data_display(dol_data: DOL):
     mo.vstack([mo.ui.table(stat, label='Statistics'), mo.ui.table(comp, label='Percentages')])
 
 
-@app.cell
+@app.cell(hide_code=True)
 def fc_plot():
     mo.vstack([fc_chart, mo.ui.table(fc_chart.value)])
 
