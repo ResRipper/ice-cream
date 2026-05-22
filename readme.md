@@ -29,6 +29,7 @@
 - `calculator/calculate_mo.py`：基于最高 DoL 的冰激凌配方与属性计算器
     - 需安装 Marimo, Altair, Numpy, Scipy 和 Pandas
     - 执行：`marimo run ./.../calculate_mo.py`
+    - [在线版本](https://marimo.app/l/rrbjbm)
 - `data/*.json`：不同原料中的脂肪和 MSNF 的占比
     - 打开计算器后在最上方的文件框中上传
 

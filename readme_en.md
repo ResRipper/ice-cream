@@ -28,6 +28,7 @@ There are some handy scripts I have created to simplify the calculation:
 - `data/cal_original.py`: DoL calculator
     - Prerequisites: Marimo, Altair, Numpy, Scipy and Pandas
     - `marimo run ./.../calculate_mo.py`
+    - [View on marimo.app](https://marimo.app/l/rrbjbm)
 - `data/*.json`: Ratio of fat & MSNF in different product
     - Upload all files to the calculator
 
