@@ -1,6 +1,8 @@
 # Ice cream
 
 > [中文](./readme.md)
+>
+> GitHub cannot render LaTeX equations and symbols correctly, please clone this repo before reading.
 
 This isn't a recipe, but rather simple instructions on how to create one based on the ingredients available to you.
 
