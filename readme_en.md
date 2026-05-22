@@ -54,7 +54,7 @@ There are some handy scripts I have created to simplify the calculation:
 
         Industry normally use the 9-point hedonic scale to measure the degree of liking the customer feel about the product or service, the number itself is called the degree of liking (DOL). 1 means dislike extremely, 9 means like extremely. The percentage of fat and sugar can be determine by the [degree of liking (DOL) equation](https://www.journalofdairyscience.org/article/S0022-0302(96)76561-X/pdf):
 
-        Set $X_{1}=$ sugar percentage, $X_{2}=$ fat percentage, $Y=$ DOL, then
+        Set $X_{1}$ as sugar percentage, $X_{2}$ as fat percentage, $Y$ as the DOL, then
 
         - Texture and mouthfeel DOL
             $$
